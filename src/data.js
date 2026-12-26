@@ -20,11 +20,11 @@ export const site = {
   },
   projects: [
     {
-      name: "Nilu, an AI-Companion for My Father",
+      name: "An AI Companion for My Father",
       categories: ["Personal"],
       tagline: "Personal project",
       description:
-        "Designed and built a warm, voice-friendly AI companion that keeps my father company and supports his daily routine after the passing of my mother. It has daily conversation, gentle health check-ins, and a respectful, family-aware persona, with clear honesty that it's an AI. Validated with a real-world questionnaire from my father's daily life. Dedicated to my mother Late Smt. Nilu Sinha.",
+        "Designed and built a warm, voice-friendly AI companion that keeps my father company and supports his daily routine after the passing of my mother. It has daily conversation, gentle health check-ins, and a respectful, family-aware persona, with clear honesty that it's an AI. Validated with a real-world questionnaire from my father's daily life. Dedicated to my mother.",
     },
     {
       name: "VigilAI CareIntegrity",
@@ -32,7 +32,7 @@ export const site = {
       tagline: "Institution-wide clinical documentation integrity",
       context: "flagship prototype",
       description:
-        "Institution-wide audit platform for hospitals and health systems. It detects tampered, inconsistent or risky entries in medical records across departments before they become compliance, billing or legal problems, and gives reviewers a clear evidence trail. It's VigilAI's flagship product, and the one I plan to scale with EWOR's support.",
+        "Institution-wide audit platform for hospitals and health systems. It detects tampered, inconsistent or risky entries in medical records across departments before they become compliance, billing or legal problems, and gives reviewers a clear evidence trail. It's VigilAI's flagship product.",
       builtWith: ["Python", "local web app", "append-only records"],
       tests: "131 automated tests",
       feature: true,
