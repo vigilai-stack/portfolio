@@ -6,7 +6,7 @@ https://main.d278phlib7m3pl.amplifyapp.com
 
 ## Projects
 
-**Nilu, an AI-Companion for My Father**  
+**An AI Companion for My Father**  
 Designed and built a warm, voice-friendly AI companion that keeps my father company and supports his daily routine after the passing of my mother.
 
 **VigilAI CareIntegrity**  
